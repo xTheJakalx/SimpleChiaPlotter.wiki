@@ -8,7 +8,7 @@ Using this app is pretty straight forward and if you can use the actual CHIA GUI
 
 ![App main image](https://github.com/xTheJakalx/SimpleChiaPlotter/blob/main/SCP_Main.PNG)
 
-You can click farmer/pool plot key to work with specific keys.
+You can click farmer/pool public key to work with specific keys.
 
 Click enable on 2nd temp directory to use it but that is optional.
 
