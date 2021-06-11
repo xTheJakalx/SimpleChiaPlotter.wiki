@@ -1,4 +1,4 @@
-Welcome to the SimpleChiaPlotter wiki!
+# Welcome to the SimpleChiaPlotter wiki!
 
 
 ***
@@ -12,6 +12,11 @@ You can click farmer/pool plot key to work with specific keys.
 
 Click enable on 2nd temp directory to use it but that is optional.
 
+![App settings image](https://github.com/xTheJakalx/SimpleChiaPlotter/blob/main/SCP_Settings.PNG)
+
+Current Chia Deamon folder - change this when your client get an update.
+
+Executable - this was included in case the exe name changes
 
 ***
 
